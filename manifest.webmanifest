@@ -1,0 +1,11 @@
+{
+  "name": "Troupeau — Pensez pareil",
+  "short_name": "Troupeau",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fff6e6",
+  "theme_color": "#ffc83d",
+  "lang": "fr",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
